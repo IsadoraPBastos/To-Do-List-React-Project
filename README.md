@@ -12,6 +12,10 @@ Uma lista de tarefas simples e organizada, construída com **React** e **Tailwin
 
 Este é o meu **primeiro projeto em React**, criado para praticar conceitos como componentes, Context API, gerenciamento de estado, renderização condicional e portals.
 
+### 🌐 Acesse online
+
+🔗 **Site:** https://to-do-list-react-project.onrender.com
+
 ### 🚀 Como iniciar
 
 Clone o repositório e instale as dependências:
@@ -82,6 +86,10 @@ Este projeto foi construído como um exercício de aprendizado enquanto eu estud
 A simple and organized to-do list app built with **React** and **Tailwind CSS**.
 
 This is my **first React project**, built to practice core concepts like components, Context API, state management, conditional rendering, and portals.
+
+### 🌐 Live demo 
+
+🔗 **Website:** https://to-do-list-react-project.onrender.com
 
 ### 🚀 Getting Started
 
